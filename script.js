@@ -17,3 +17,12 @@ button.addEventListener('click', function() {
     // 4. Log a message to the browser console (Press F12 to see it)
     console.log("The button was clicked!");
 });
+
+const contactForm = document.getElementById('contactForm');
+
+if (contactForm) {
+    contactForm.addEventListener('submit', function(event) {
+        event.preventDefault(); // Prevents the page from reloading
+        alert("Thanks for reaching out! I'll get back to you soon.");
+    });
+}

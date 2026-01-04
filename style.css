@@ -47,3 +47,23 @@ footer {
     font-size: 0.8rem;
     color: #777;
 }
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+input, textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
